@@ -18,6 +18,18 @@ Personalized interview prep powered by AI. Paste your resume and a job descripti
 - [Tailwind CSS v4](https://tailwindcss.com/) — utility-first styling
 - Deployed on [Vercel](https://vercel.com/)
 
+## Screenshots
+
+### Home Screen
+![IntervAI Input Screen](public/screenshots/InterAI-home.png)
+
+
+### Input Screen
+![IntervAI Input Screen](public/screenshots/InterAI-Input.png)
+
+### Results Screen
+![IntervAI Results Screen](public/screenshots/IntervAI-output.png)
+
 ## Getting Started
 
 ### 1. Clone the repo
